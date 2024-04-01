@@ -22,7 +22,7 @@ platformdirs==4.2.0
 pycparser==2.21
 Pygments==2.17.2
 PyYAML==6.0.1
-referencing==0.33.0
+referencing==0.34.0
 resolvelib==1.0.1
 rich==13.7.1
 rpds-py==0.18.0
